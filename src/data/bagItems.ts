@@ -1,0 +1,125 @@
+import {
+  SiPython,
+  SiCplusplus,
+  SiTensorflow,
+  SiPytorch,
+  SiNumpy,
+  SiPandas,
+  SiScikitlearn,
+  SiDocker,
+  SiTerraform,
+  SiGit,
+  SiGithub,
+} from "react-icons/si";
+import { FaJava, FaAws, FaDatabase } from "react-icons/fa6";
+import { VscAzure } from "react-icons/vsc";
+import type { BagItemData } from "@/types";
+
+// Pokemon-item-style flavor text for each piece of tech in the bag.
+export const bagItems: BagItemData[] = [
+  {
+    id: "python",
+    name: "Python",
+    icon: SiPython,
+    category: "language",
+    flavorText: "A versatile tool. The trainer's go-to for almost everything.",
+  },
+  {
+    id: "java",
+    name: "Java",
+    icon: FaJava,
+    category: "language",
+    flavorText: "A sturdy, object-oriented tool that runs nearly anywhere.",
+  },
+  {
+    id: "cpp",
+    name: "C++",
+    icon: SiCplusplus,
+    category: "language",
+    flavorText: "A high-performance tool for when speed really matters.",
+  },
+  {
+    id: "tensorflow",
+    name: "TensorFlow",
+    icon: SiTensorflow,
+    category: "ml",
+    flavorText: "Channels raw data into trained neural networks.",
+  },
+  {
+    id: "pytorch",
+    name: "PyTorch",
+    icon: SiPytorch,
+    category: "ml",
+    flavorText: "A flexible tool favored for research-grade deep learning.",
+  },
+  {
+    id: "numpy",
+    name: "NumPy",
+    icon: SiNumpy,
+    category: "data",
+    flavorText: "Crunches numbers at incredible speed.",
+  },
+  {
+    id: "pandas",
+    name: "Pandas",
+    icon: SiPandas,
+    category: "data",
+    flavorText: "Organizes messy data into tidy tables.",
+  },
+  {
+    id: "scikit-learn",
+    name: "Scikit-learn",
+    icon: SiScikitlearn,
+    category: "ml",
+    flavorText: "A reliable toolkit of classic machine learning moves.",
+  },
+  {
+    id: "docker",
+    name: "Docker",
+    icon: SiDocker,
+    category: "cloud",
+    flavorText: "Packs a project into a capsule that runs anywhere.",
+  },
+  {
+    id: "terraform",
+    name: "Terraform",
+    icon: SiTerraform,
+    category: "cloud",
+    flavorText: "Summons entire cloud environments from a blueprint.",
+  },
+  {
+    id: "aws",
+    name: "AWS",
+    icon: FaAws,
+    category: "cloud",
+    flavorText: "A vast region full of servers to deploy onto.",
+  },
+  {
+    id: "azure",
+    name: "Azure",
+    icon: VscAzure,
+    category: "cloud",
+    flavorText: "Another sprawling cloud region, Microsoft-flavored.",
+  },
+  {
+    id: "git",
+    name: "Git",
+    icon: SiGit,
+    category: "tooling",
+    flavorText: "Tracks every step of a project's journey through time.",
+  },
+  {
+    id: "github",
+    name: "GitHub",
+    icon: SiGithub,
+    category: "tooling",
+    flavorText: "A social hub where trainers showcase their teams.",
+  },
+  {
+    id: "sql",
+    name: "SQL",
+    icon: FaDatabase,
+    category: "data",
+    flavorText: "Speaks directly to the vaults where data is stored.",
+  },
+];
